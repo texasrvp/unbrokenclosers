@@ -25,7 +25,9 @@ SETTINGS (js/config.js)
 - booking slots by weekday, blocked dates, session lengths
 - calendlyUrl: paste a Calendly or Cal.com link to replace the request form with a live calendar
 
-VIDEOS (js/videos.js)   paste a YouTube ID into youtubeId and "Coming soon" becomes playable.
+VIDEOS (js/config.js -> videos)   paste each YouTube ID (or the whole YouTube link) next to its script number.
+                        One paste puts it on the Videos page and its matching fear or objection page.
+                        The Videos menu link appears once 3 videos have an ID. Titles live in js/videos.js.
 PHOTO (about.html)      save as img/lj.jpg and uncomment the <img> line in the portrait block.
 LOGO FILES (img/)       mark.svg (icon), seal.svg / seal.png (emblem for awards, cards, social profiles),
                         og-image.png (link preview image), favicons and app icons.
@@ -112,3 +114,8 @@ OCTOBER 2026 UPGRADES: SETUP CHECKLIST
    In GA4 → Admin → Events, mark generate_lead, booking_scheduled and skool_join_click as key events.
 
 Tests: npm test (functions) and python3 tests/smoke.py (every page in a browser).
+
+DEC 2026 UPDATE
+- Videos: one list in js/config.js ("videos"), numbered like the scripts doc. Blank = hidden everywhere.
+- Credibility strip shows 30+ years in sales and 1,000+ reps trained (credentials in js/config.js).
+- Privacy policy names Resend (email), Cal.com (booking) and Skool (Closer's Circle).

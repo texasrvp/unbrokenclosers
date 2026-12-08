@@ -46,7 +46,7 @@ with sync_playwright() as p:
     if SHOTS: pg.screenshot(path=str(SHOTS / "mobile-dealerships.png"))
     pg.close()
     pg = c.new_page(); pg.goto(f"{BASE}/index.html")
-    check(pg.locator(".cred li:visible").count() == 4, "credibility strip shows only the 4 real facts")
+    check(pg.locator(".cred li:visible").count() == 6, "credibility strip shows the 4 facts plus the 2 numbers set in config")
     check(pg.locator("[data-hello-video]").first.is_hidden(), "hello video hidden until a video is set")
     if SHOTS: pg.screenshot(path=str(SHOTS / "mobile-home.png"))
     pg.close(); c.close()
