@@ -5,6 +5,10 @@
   directory = "netlify/functions"
   node_bundler = "esbuild"
 
+# Coach's Desk morning email: 13:05 UTC = 7:05 AM Central (8:05 AM in summer)
+[functions."desk-digest"]
+  schedule = "5 13 * * *"
+
 [[redirects]]
   from = "/api/*"
   to = "/.netlify/functions/:splat"
@@ -70,3 +74,9 @@
   from = "/book"
   to = "/book.html"
   status = 301
+
+[[headers]]
+  for = "/desk.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"

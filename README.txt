@@ -119,3 +119,16 @@ DEC 2026 UPDATE
 - Videos: one list in js/config.js ("videos"), numbered like the scripts doc. Blank = hidden everywhere.
 - Credibility strip shows 30+ years in sales and 1,000+ reps trained (credentials in js/config.js).
 - Privacy policy names Resend (email), Cal.com (booking) and Skool (Closer's Circle).
+
+COACH'S DESK (unbrokenclosers.com/desk.html) — your private client tracker and ad maker
+- Set in Netlify > Environment variables:
+    UC_ADMIN_PASSWORD         the password you'll use to sign in (make it long)
+    UC_CALCOM_WEBHOOK_SECRET  any long random text; paste the same text into the Cal.com webhook
+    UC_NOTIFY_EMAIL           where the 7 AM "who to call today" email goes
+- Cal.com: Settings > Developer > Webhooks > New. URL https://unbrokenclosers.com/api/calcom,
+  secret = UC_CALCOM_WEBHOOK_SECRET, events: Booking created, rescheduled, cancelled.
+- Every website form (bookings, scorecards, referrals, award requests, nominations) lands in the Desk
+  automatically with a call-back due today. Rep signups land under Signups.
+- Records are stored in Netlify Blobs (store "uc-desk"). Use Export on the Desk for a spreadsheet backup.
+- The Ads tab makes square posts, story covers and printed flyers with a QR code, in brand colors.
+- js/vendor/qr.min.js: QR encoder (c) Kazuhiko Arase, MIT license.

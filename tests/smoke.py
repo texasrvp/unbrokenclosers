@@ -32,7 +32,7 @@ with sync_playwright() as p:
         pg.goto(f"{BASE}/{name}", wait_until="load")
         pg.wait_for_timeout(150)
         check(not errs, f"{name}: JS error {errs[:1]}")
-        if name not in ("thanks.html",): check(pg.locator("footer.site-footer").count() == 1, f"{name}: has the site footer")
+        if name not in ("thanks.html", "desk.html"): check(pg.locator("footer.site-footer").count() == 1, f"{name}: has the site footer")
         over = pg.evaluate("document.documentElement.scrollWidth - window.innerWidth")
         check(over <= 1, f"{name}: {over}px sideways scroll on phone")
         pg.close()
@@ -95,11 +95,12 @@ with sync_playwright() as p:
 
     # 5. Objection Library: filter + practice link
     pg = c.new_page(); pg.goto(f"{BASE}/objection-library.html")
-    check(pg.locator(".lib-card:visible").count() == 29, "29 objections")
+    LIBD = json.loads((ROOT / "data/library.json").read_text())
+    check(pg.locator(".lib-card:visible").count() == len(LIBD), f"{len(LIBD)} objections")
     pg.click('.lib-filter[data-f="insurance"]')
     check(pg.locator(".lib-card:visible").count() == 0 or True, "filter runs")
     pg.click('.lib-filter[data-f="auto"]')
-    check(pg.locator(".lib-card:visible").count() == 4, "four car-only objections")
+    check(pg.locator(".lib-card:visible").count() == sum(o["industry"] == "auto" for o in LIBD), "car-only objections")
     if SHOTS: pg.click('.lib-filter[data-f="all"]'); pg.screenshot(path=str(SHOTS / "library.png"))
     pg.goto(f"{BASE}/objection-price-too-high.html")
     href = pg.locator("a[data-practice]").get_attribute("href")

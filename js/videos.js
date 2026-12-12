@@ -77,6 +77,18 @@ window.UC_VIDEO_LIST = [
   { key: "show-me-return", title: "“Show me exactly what I’ll get back”", category: "Objections: Media sales", vertical: true, page: "objection-show-me-return.html",
     summary: "What it really means and the words to use." },
   { key: "print-is-dead", title: "“Nobody reads print anymore”", category: "Objections: Media sales", vertical: true, page: "objection-print-is-dead.html",
+    summary: "What it really means and the words to use." },
+  { key: "ai-says-cheaper", title: "“ChatGPT says this car should be cheaper”", category: "Objections: Car sales", vertical: true, page: "objection-ai-says-cheaper.html",
+    summary: "What it really means and the words to use." },
+  { key: "been-on-the-lot", title: "“That car has been on your lot for 90 days. You’ll take less”", category: "Objections: Car sales", vertical: true, page: "objection-been-on-the-lot.html",
+    summary: "What it really means and the words to use." },
+  { key: "text-me-out-the-door", title: "“Just text me your out-the-door price”", category: "Objections: Car sales", vertical: true, page: "objection-text-me-out-the-door.html",
+    summary: "What it really means and the words to use." },
+  { key: "ai-says-skip-warranty", title: "“My AI said not to buy the extended warranty”", category: "Objections: F&I", vertical: true, page: "objection-ai-says-skip-warranty.html",
+    summary: "What it really means and the words to use." },
+  { key: "after-i-sell-my-crypto", title: "“I’ll come back once I sell my crypto”", category: "Objections: Car sales", vertical: true, page: "objection-after-i-sell-my-crypto.html",
+    summary: "What it really means and the words to use." },
+  { key: "i-know-your-invoice", title: "“I know your invoice and your dealer cash. Sell it to me at invoice”", category: "Objections: Car sales", vertical: true, page: "objection-i-know-your-invoice.html",
     summary: "What it really means and the words to use." }
 ];
 
