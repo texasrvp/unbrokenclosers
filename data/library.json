@@ -460,5 +460,103 @@
     "say": "“Thank you so much for sharing. Would you care if I offered an opinion? When's the last time you threw away a magazine with someone you know in it? It's about showing up where your neighbors already pay attention.”",
     "variants": {},
     "drill": "Nobody reads print anymore."
+  },
+  {
+    "slug": "ai-says-cheaper",
+    "objection": "ChatGPT says this car should be cheaper.",
+    "industry": "auto",
+    "means": "They did their homework and they want to know you’ll be straight with them. The AI gave them a number from listings, not from your store, your trade and today’s incentives. They’re not attacking you. They’re asking you to prove the price is fair.",
+    "avoid": "Making fun of the AI or saying “those numbers are fake.” They trust that phone more than they trust you right now. Fight it and you lose them.",
+    "steps": [
+      "Thank them and ask to see what the AI told them. Read it with them, side by side.",
+      "Match it line by line: same trim, same miles, same packages, same fees, same incentives they actually qualify for.",
+      "Show the out-the-door difference, then ask: “If I can show you it’s fair, are you ready to drive it today?”"
+    ],
+    "say": "“Thank you so much, I love that you came prepared. Can I see what it told you? Let’s look at it together. Is that the same trim, same miles, same package? Does it include the fees and the rebates you actually qualify for? Let’s put it right next to ours. If I show you ours is fair, apples to apples, is this the one you want to drive home?”",
+    "variants": {
+      "auto": "“Smart move using AI. I use it too. Here’s the thing it can’t see: your trade, your credit and the rebates that fit you. Give me five minutes to plug in the real numbers and we’ll compare them to what your phone says. Deal?”"
+    },
+    "drill": "ChatGPT says this exact car should be about three thousand dollars cheaper."
+  },
+  {
+    "slug": "been-on-the-lot",
+    "objection": "That car has been on your lot for 90 days. You’ll take less.",
+    "industry": "auto",
+    "means": "Their AI or a website told them how long the car has been sitting, and they think that means you’re desperate. What they really want is to feel like they got a deal nobody else could get.",
+    "avoid": "Lying about how long it’s been there, or getting defensive. They can look it up in ten seconds, and one lie ends the deal.",
+    "steps": [
+      "Agree with what’s true. Yes, it’s been here a while.",
+      "Turn the time into value: it’s ready, inspected and priced to move already.",
+      "Ask what number gets them in it today, then take it to your manager with a real commitment."
+    ],
+    "say": "“Thank you so much. You’re right, it’s been with us a little while, and that’s why it’s already priced where it is. Can I ask you a question? If we can make the numbers work, is this the car you want? Then let’s see what we can do. Give me your best number and a yes, and I’ll go fight for you.”",
+    "variants": {},
+    "drill": "I looked it up. This truck has been sitting on your lot for ninety days, so you’ll take less."
+  },
+  {
+    "slug": "text-me-out-the-door",
+    "objection": "Just text me your out-the-door price.",
+    "industry": "auto",
+    "means": "They want to shop without the pressure of sitting in your store. Many of them are comparing several dealers at once, often with an AI helping them. If you send a bare number, you become one number in a list.",
+    "avoid": "Refusing to give a price, or sending a number with no name, no relationship and no reason to come see you. Ignoring the request is worse: they’ll buy from the store that answered.",
+    "steps": [
+      "Answer fast and give them a real, honest out-the-door number.",
+      "Ask two quick questions that make the number accurate: trade and how they’re paying.",
+      "Give them a reason to pick you: hold the car, set a time, make it easy to finish."
+    ],
+    "say": "“Absolutely, thank you for reaching out. Here’s the out-the-door on the one you asked about. So I don’t give you a number that changes later, two quick questions: do you have a trade, and are you paying cash or financing? If it looks good, I can hold the car for you until 6 tonight. Want me to?”",
+    "variants": {
+      "auto": "“Here it is in writing: price, tax, title, license and fees, every line. No surprises when you get here. I’ve got it held under your name until tomorrow at noon. What time works for you to come drive it?”"
+    },
+    "drill": "I’m not coming in. Just text me your best out-the-door price and I’ll let you know."
+  },
+  {
+    "slug": "ai-says-skip-warranty",
+    "objection": "My AI said not to buy the extended warranty.",
+    "industry": "fi",
+    "means": "They asked a general question and got a general answer. The AI doesn’t know how long they keep their cars, how many miles they drive, or what one repair would do to their budget. They still want to be protected. They just don’t want to be sold.",
+    "avoid": "Pushing harder, scaring them, or acting like the coverage is required. Under today’s rules every product has to be their choice, clearly explained, with the price shown.",
+    "steps": [
+      "Agree that it’s their choice, and mean it.",
+      "Ask about their life: how long they keep cars, how many miles, what a $2,500 repair would do to their month.",
+      "Show the real cost per month next to one common repair, then let them decide."
+    ],
+    "say": "“Thank you so much. And it’s completely your choice. That AI gave you a good general answer. Can I ask you a couple of questions so we can see if it fits you? How long do you usually keep a car? About how many miles a year? If the transmission went out in year five, would $3,000 be easy to cover? Here’s what it costs a month, right next to that repair. You decide, and I’m good either way.”",
+    "variants": {
+      "fi": "“Here’s the menu. Every option, every price, and the one without anything is right there too. Most people who keep their cars past the factory warranty pick this middle one. Which one feels right to you?”"
+    },
+    "drill": "My AI said extended warranties are a waste of money, so I don’t want it."
+  },
+  {
+    "slug": "after-i-sell-my-crypto",
+    "objection": "I’ll come back once I sell my crypto.",
+    "industry": "auto",
+    "means": "They have the money, but it’s tied up, and they’re waiting for the price to go up. It’s really a timing and down-payment question. Most dealers can’t take crypto directly, and most lenders won’t either.",
+    "avoid": "Giving tax or investment advice, or telling them crypto is a bad idea. That’s not your job, and it will make them dig in.",
+    "steps": [
+      "Respect the plan. Don’t argue about their investment.",
+      "Separate the car from the crypto: find a payment that works today with what they have now.",
+      "Show how a bigger down payment later can still lower the loan (when their lender allows it), and point them to their tax pro for the crypto side."
+    ],
+    "say": "“Thank you so much, that makes sense, and I’m not going to tell you what to do with your investment. Can I ask a question? If we could get you in the car today with what you have now, at a payment you’re comfortable with, would that work? Then when you sell, you can put that toward the loan if your lender allows it. Talk to your tax person about the crypto part. Let’s look at the numbers.”",
+    "variants": {},
+    "drill": "I want this car, but I’m waiting to sell my Bitcoin first. Prices should be up next month."
+  },
+  {
+    "slug": "i-know-your-invoice",
+    "objection": "I know your invoice and your dealer cash. Sell it to me at invoice.",
+    "industry": "auto",
+    "means": "They found invoice, holdback and factory money online, and they think they’ve found your real cost. What they really want is proof they’re not overpaying. Fair beats cheap for most people.",
+    "avoid": "Arguing about what your invoice is, or saying “that’s not real.” Some of it is real. Fighting over the dealer’s cost turns you into the bad guy.",
+    "steps": [
+      "Thank them for doing their research.",
+      "Move the conversation from your cost to their total: out-the-door price, trade value and payment.",
+      "Show the value only your store gives: service, the car being here today, how you treat them after the sale."
+    ],
+    "say": "“Thank you so much, you did your homework. I respect that. Can I ask you a question? At the end of the day, isn’t the number that matters the one you pay, out the door, with your trade? Let’s work on that number together. And let me show you what you get here that you don’t get anywhere else.”",
+    "variants": {
+      "auto": "“You’re right that there’s factory money on some of these, and if a rebate is yours, you’ll get every dollar of it. The rest is how we keep the lights on and the service bay open for you. Let’s get your out-the-door number. If it’s fair, are we doing this today?”"
+    },
+    "drill": "I’ve seen the invoice and I know about the holdback and the dealer cash. I’ll pay invoice and not a penny more."
   }
 ]

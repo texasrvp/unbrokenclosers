@@ -57,7 +57,14 @@ window.UC_CONFIG = {
     "app-cheaper": "",                   // 27. An app quoted me cheaper.
     "own-facebook-ads": "",              // 28. I'll just run my own Facebook ads.
     "show-me-return": "",                // 29. Show me exactly what I'll get back.
-    "print-is-dead": ""                 // 30. Nobody reads print anymore.
+    "print-is-dead": "",                // 30. Nobody reads print anymore.
+    // The 2026 buyer: AI, crypto and invoice (scripts 31-36)
+    "ai-says-cheaper": "",               // 31. ChatGPT says this car should be cheaper.
+    "been-on-the-lot": "",               // 32. That car has been on your lot for 90 days. You’ll take less.
+    "text-me-out-the-door": "",          // 33. Just text me your out-the-door price.
+    "ai-says-skip-warranty": "",         // 34. My AI said not to buy the extended warranty.
+    "after-i-sell-my-crypto": "",        // 35. I’ll come back once I sell my crypto.
+    "i-know-your-invoice": ""           // 36. I know your invoice and your dealer cash. Sell it to me at invoice.
   },
 
 
