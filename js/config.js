@@ -11,8 +11,55 @@ window.UC_CONFIG = {
   // and next to your name on the home page. If the file isn't there, the site shows nothing broken.
   photo: "img/lj.jpg",
 
-  // Show the Videos page in the menu. Turn on once at least 3 videos have a youtubeId in js/videos.js.
+  // Force the Videos menu link on (true) or leave it automatic (false = shows once 3 videos have an ID below).
   showVideos: false,
+
+  // ===== YOUR VIDEOS: the only thing left to fill in =====
+  // After you post a video on YouTube, paste its ID between the quotes. That one paste puts it on the
+  // Videos page AND on its matching page (the fear on fears.html, the objection on its own page).
+  // The ID is the part after "shorts/" or "v=":  youtube.com/shorts/AbC123xyz  ->  "AbC123xyz"
+  // Numbers match the scripts doc (Script 1, F1-F7, Scripts 2-30). Blank = hidden, nothing looks broken.
+  // The Videos menu link turns on by itself once 3 videos have an ID.
+  videos: {
+    "hello": "",                         // Script 1: the 90-second hello (also plays on Home and About)
+    "fear-money": "",                    // F1. The Fear of Making Money
+    "fear-success": "",                  // F2. The Fear of Being Successful
+    "fear-cold-calling": "",             // F3. The Fear of Cold-Calling
+    "fear-prospecting": "",              // F4. The Fear of Prospecting
+    "fear-winning": "",                  // F5. The Fear of Winning
+    "fear-referrals": "",                // F6. The Fear of Asking for Referrals
+    "fear-closing": "",                  // F7. The Fear of Closing
+    "price-too-high": "",                // 2. Your price is too high.
+    "think-about-it": "",                // 3. I need to think about it.
+    "talk-to-my-spouse": "",             // 4. I need to talk to my spouse first.
+    "just-looking": "",                  // 5. I’m just looking.
+    "cheaper-somewhere-else": "",        // 6. I can get it cheaper somewhere else.
+    "trade-offer-too-low": "",           // 7. Your trade offer is way too low.
+    "payment-too-high": "",              // 8. The monthly payment is too high.
+    "not-ready-today": "",               // 9. I’m not ready to buy today.
+    "send-me-information": "",           // 10. Just send me some information.
+    "already-have-someone": "",          // 11. I already have someone for that.
+    "happy-with-what-i-have": "",        // 12. I’m happy with what I have.
+    "no-time-right-now": "",             // 13. I don’t have time right now.
+    "been-burned-before": "",            // 14. I’ve been burned before.
+    "shop-around": "",                   // 15. I want to shop around first.
+    "cant-afford-it": "",                // 16. I can’t afford it right now.
+    "dont-need-it": "",                  // 17. I don’t need it.
+    "call-me-later": "",                 // 18. Call me back in a few months.
+    "no-extended-warranty": "",          // 19. I don’t want an extended warranty.
+    "whats-your-best-price": "",         // 20. Just give me your best price.
+    "advertising-doesnt-work": "",       // 21. Advertising doesn’t work for my business.
+    "wait-for-rates": "",                // 22. I'll wait for rates to come down.
+    "upside-down": "",                   // 23. I owe more on my car than it's worth.
+    "buy-online": "",                    // 24. I'll just buy it online and have it delivered.
+    "rate-went-up": "",                  // 25. My rate went up again. I'm shopping around.
+    "raise-deductible": "",              // 26. I'll just raise my deductible.
+    "app-cheaper": "",                   // 27. An app quoted me cheaper.
+    "own-facebook-ads": "",              // 28. I'll just run my own Facebook ads.
+    "show-me-return": "",                // 29. Show me exactly what I'll get back.
+    "print-is-dead": ""                 // 30. Nobody reads print anymore.
+  },
+
 
   // Google Analytics 4 measurement ID, e.g. "G-XXXXXXX". Blank = no tracking scripts load.
   ga4Id: "G-E8PH05W2J0",
@@ -60,11 +107,12 @@ window.UC_CONFIG = {
   //   why: "14 units and a 100% CSI month", photo: "img/winners/jane.jpg" }   (why and photo are optional)
   hallOfFame: [],
 
-  // 90-second hello video on the home and About pages. Fill ONE: a YouTube ID, a Vimeo ID or an MP4 path (e.g. "img/hello.mp4").
-  helloVideo: { youtubeId: "", vimeoId: "", mp4: "", poster: "img/lj.jpg" },
+  // 90-second hello video on the home and About pages. Easiest: paste its YouTube ID into videos.hello above.
+  // Or fill ONE here instead: a Vimeo ID or an MP4 path (e.g. "img/hello.mp4"). vertical: true if you film it on a phone held upright.
+  helloVideo: { youtubeId: "", vimeoId: "", mp4: "", poster: "img/lj.jpg", vertical: false },
 
   // Optional numbers for the credibility strip on the home page. Leave null to hide. Real numbers only.
-  credentials: { yearsInSales: null, repsTrained: null, statesLed: null },
+  credentials: { yearsInSales: 30, repsTrained: 1000, statesLed: null },
 
   // Automatic follow-up emails after the assessment, quiz, scorecard and newsletter (needs RESEND_API_KEY in Netlify).
   emailFollowUp: true,

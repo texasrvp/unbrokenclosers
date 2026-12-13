@@ -159,6 +159,7 @@ def objection_page(o, i):
 <section class="section on-light">
   <div class="wrap lib-page">
     <article class="lib-main">
+      <div class="vid-slot" data-video="{o["slug"]}" data-video-title="How to handle “{e(o["objection"])}”" hidden></div>
       <h2>What It Usually Means</h2>
       <p>{e(o["means"])}</p>
       <h2>What Not to Say</h2>
@@ -382,6 +383,7 @@ fear_sections = "".join(f"""
         <div><h3>What it costs you</h3><p>{e(f['cost'])}</p></div>
         <div class="fear-step"><h3>Your first step</h3><p>{e(f['step'])}</p></div>
       </div>
+      <div class="vid-slot" data-video="fear-{f['slug']}" data-video-title="{e(f['name'])}" hidden></div>
     </article>""" for i, f in enumerate(FEARS))
 toc = "".join(f'<a href="#{f["slug"]}">{e(f["short"])}</a>' for f in FEARS)
 body = f"""

@@ -1254,3 +1254,13 @@ body.nav-open { overflow: hidden; }
 .hero .lede, .page-hero p { color: #dbe3f7; }
 .hero .fine { color: #b6c2e0; }
 .hero .fine { max-width: 33rem; }
+
+/* Video slots on fear and objection pages (filled from config videos) */
+.vid-slot { margin: 1.5rem 0 0; }
+.lib-main > .vid-slot { margin: 0 0 2rem; }
+.vid-frame { position: relative; aspect-ratio: 9 / 16; max-width: 340px; background: var(--asphalt); border-radius: var(--radius-md); overflow: hidden; box-shadow: 0 10px 30px rgba(8,24,74,0.25); }
+.vid-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.vid-play { position: absolute; inset: 0; width: 100%; border: 0; cursor: pointer; background: var(--asphalt) center / cover no-repeat; }
+.vid-play:hover .hello-icon, .vid-play:focus-visible .hello-icon { transform: scale(1.06); }
+.vid-cap { margin: 0.6rem 0 0; color: var(--steel); }
+.hello-frame.vertical { aspect-ratio: 9 / 16; max-width: 380px; margin-inline: auto; }

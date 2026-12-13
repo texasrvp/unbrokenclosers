@@ -136,8 +136,18 @@
     probe.src = cfg.photo;
   }
 
-  /* ---------- Videos menu link: hidden until videos are published ---------- */
-  if (!cfg.showVideos) {
+  /* ---------- Video IDs: one list in config.js. Accepts a bare ID or a pasted YouTube link. ---------- */
+  window.UC_ytId = function (v) {
+    v = String(v || "").trim();
+    var m = v.match(/(?:shorts\/|v=|youtu\.be\/|embed\/|live\/)([\w-]{6,20})/);
+    if (m) return m[1];
+    return /^[\w-]{6,20}$/.test(v) ? v : "";
+  };
+  window.UC_videoId = function (key) { return window.UC_ytId((cfg.videos || {})[key]); };
+  var liveVideos = Object.keys(cfg.videos || {}).filter(function (k) { return window.UC_videoId(k); }).length;
+
+  /* ---------- Videos menu link: shows once 3 videos are published (or showVideos: true) ---------- */
+  if (!cfg.showVideos && liveVideos < 3) {
     document.querySelectorAll('a[href="videos.html"]').forEach(function (a) {
       var li = a.closest("li"); if (li) li.hidden = true; else a.hidden = true;
     });
@@ -517,11 +527,13 @@
   });
 
   /* ---------- 90-second hello video ---------- */
-  var hv = cfg.helloVideo || {};
+  var hv = Object.assign({}, cfg.helloVideo || {});
+  hv.youtubeId = window.UC_ytId(hv.youtubeId) || window.UC_videoId("hello");
   document.querySelectorAll("[data-hello-video]").forEach(function (box) {
     var frame = box.querySelector(".hello-frame");
     if (!frame || !(hv.youtubeId || hv.vimeoId || hv.mp4)) { box.hidden = true; return; }
     box.hidden = false;
+    if (hv.vertical) frame.classList.add("vertical");
     if (hv.mp4) {
       var v = document.createElement("video");
       v.controls = true; v.preload = "none"; v.playsInline = true; v.src = hv.mp4; if (hv.poster) v.poster = hv.poster;
@@ -544,6 +556,28 @@
       window.UC_track("video_play", { video: "hello" });
     });
     frame.appendChild(btn);
+  });
+
+  /* ---------- Video slots on the fear and objection pages (filled from config videos) ---------- */
+  document.querySelectorAll("[data-video]").forEach(function (box) {
+    var key = box.getAttribute("data-video"), id = window.UC_videoId(key);
+    if (!id) return;
+    var title = box.getAttribute("data-video-title") || "Watch Coach LJ";
+    var btn = document.createElement("button");
+    btn.type = "button"; btn.className = "vid-play";
+    btn.style.backgroundImage = "url(https://i.ytimg.com/vi/" + encodeURIComponent(id) + "/hqdefault.jpg)";
+    btn.setAttribute("aria-label", "Play: " + title);
+    btn.innerHTML = '<span class="hello-icon" aria-hidden="true"></span>';
+    btn.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0";
+      f.title = title; f.allow = "autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true;
+      btn.replaceWith(f);
+      window.UC_track("video_play", { video: key });
+    });
+    var cap = document.createElement("p"); cap.className = "vid-cap small"; cap.textContent = "Watch Coach LJ walk through it";
+    var frame = document.createElement("div"); frame.className = "vid-frame"; frame.appendChild(btn);
+    box.appendChild(frame); box.appendChild(cap); box.hidden = false;
   });
 
   /* ---------- Credibility strip numbers (only real ones from config) ---------- */
